@@ -181,7 +181,7 @@ p { text-wrap: pretty; }
   text-decoration: none;
   margin-right: auto;
 }
-.brand__mark { width: 26px; height: 26px; flex: none; }
+.brand__mark { width: 19px; height: 27px; flex: none; }
 .brand__name {
   font-family: var(--serif);
   font-size: 1.3125rem;
